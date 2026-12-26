@@ -1,0 +1,21 @@
+[
+  {
+    "record_id": "DEMO-SAMPLE-001",
+    "material_name": "Caffeine",
+    "record_type": "synthetic_demo",
+    "chemical_identifier": "PubChem CID 2519 (reference identifier for demonstration)",
+    "measurement_method": null,
+    "measurement_value": null,
+    "measurement_unit": null,
+    "detection_limit": null,
+    "uncertainty_note": "No physical sample measured. Synthetic record only.",
+    "evidence_state": "DOCUMENTED",
+    "source_reference": "https://pubchem.ncbi.nlm.nih.gov/compound/Caffeine",
+    "collection_date": null,
+    "chain_of_custody_reference": null,
+    "limitations": [
+      "Demonstration record only",
+      "Does not establish source, manufacturer, exposure or harm"
+    ]
+  }
+]

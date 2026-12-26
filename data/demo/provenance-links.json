@@ -1,0 +1,15 @@
+[
+  {
+    "link_id": "DEMO-LINK-001",
+    "from_id": "DEMO-SAMPLE-001",
+    "relationship": "possible_similarity_to",
+    "to_id": "DEMO-REFERENCE-CAFFEINE",
+    "evidence_state": "DOCUMENTED",
+    "source_reference": "https://pubchem.ncbi.nlm.nih.gov/compound/Caffeine",
+    "time_period": null,
+    "limitations": [
+      "Illustrative relationship only",
+      "No manufacturer or supply-chain relationship is asserted"
+    ]
+  }
+]

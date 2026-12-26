@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SWI Sample Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "material_name",
+    "record_type",
+    "evidence_state",
+    "source_reference"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "material_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_type": {
+      "enum": [
+        "synthetic_demo",
+        "public_reference",
+        "non_infectious_lab_reference"
+      ]
+    },
+    "chemical_identifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "measurement_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "measurement_value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "measurement_unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "detection_limit": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "uncertainty_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_state": {
+      "enum": [
+        "OBSERVED",
+        "DOCUMENTED",
+        "INDEPENDENTLY_CORROBORATED",
+        "CONTRADICTED",
+        "UNKNOWN",
+        "NOT_ASSESSED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "source_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "collection_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "chain_of_custody_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

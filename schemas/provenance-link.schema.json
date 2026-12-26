@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SWI Provenance Link",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "link_id",
+    "from_id",
+    "relationship",
+    "to_id",
+    "evidence_state",
+    "source_reference"
+  ],
+  "properties": {
+    "link_id": {
+      "type": "string"
+    },
+    "from_id": {
+      "type": "string"
+    },
+    "relationship": {
+      "enum": [
+        "reported_in",
+        "measured_in",
+        "manufactured_by",
+        "supplied_by",
+        "distributed_by",
+        "sampled_at",
+        "documented_by",
+        "possible_similarity_to"
+      ]
+    },
+    "to_id": {
+      "type": "string"
+    },
+    "evidence_state": {
+      "enum": [
+        "OBSERVED",
+        "DOCUMENTED",
+        "INDEPENDENTLY_CORROBORATED",
+        "CONTRADICTED",
+        "UNKNOWN",
+        "NOT_ASSESSED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "source_reference": {
+      "type": "string"
+    },
+    "time_period": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
